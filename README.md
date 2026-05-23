@@ -20,3 +20,9 @@ go run .
 ```sh
 go test ./...
 ```
+
+## Build
+
+```sh
+go build -o position-size-calculator .
+```
