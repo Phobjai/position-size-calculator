@@ -1,0 +1,5 @@
+position-size-calculator
+*.app/
+*.exe
+*.test
+.DS_Store
